@@ -1,0 +1,349 @@
+/* =====================================================
+   CSS ERROR DEMONSTRATION
+   ===================================================== */
+
+/*  Incorrect CSS (Error Example) */
+/*
+.profile card {
+    width: 300px;
+}
+*/
+
+/*  Corrected CSS */
+/*
+.profile-card {
+    width: 300px;
+}
+*/
+
+
+/* =====================================================
+   GLOBAL / RESET STYLES
+   ===================================================== */
+
+* {
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    /* CSS Box Model */
+    font-family: sans-serif;
+    /* CSS Fonts */
+}
+
+body {
+    background-color: #f2f6fb;
+    /* CSS Background */
+}
+
+
+/* =====================================================
+   HEADER SECTION
+   ===================================================== */
+
+#header {
+    background: linear-gradient(to right, #007bff, #00c6ff);
+    color: white;
+    /* CSS Colors */
+    text-align: center;
+    /* CSS Text */
+    padding: 30px;
+    /* CSS Padding */
+}
+
+
+/* =====================================================
+   NAVIGATION BAR
+   ===================================================== */
+
+.navbar {
+    background-color: #222;
+    padding: 10px 0;
+    position: sticky;
+    top: 0;
+    z-index: 1000;
+    /* CSS Z-index */
+}
+
+.navbar ul {
+    list-style: none;
+    /* CSS Lists */
+    text-align: center;
+}
+
+.navbar ul li {
+    display: inline-block;
+    /* CSS Inline-block */
+    margin: 0 10px;
+    /* CSS Margin */
+}
+
+.navbar ul li a {
+    color: white;
+    text-decoration: none;
+    /* CSS Links */
+    padding: 15px 20px;
+    display: inline-block;
+}
+
+/* Pseudo-class Example */
+.navbar ul li a:hover {
+    background-color: #007bff;
+}
+
+
+/* =====================================================
+   MAIN LAYOUT
+   ===================================================== */
+
+.container {
+    max-width: 1200px;
+    /* CSS Max-width */
+    margin: auto;
+    /* CSS Align */
+}
+
+.content {
+    width: 70%;
+    /* CSS Width */
+    float: left;
+    /* CSS Float */
+    padding: 20px;
+}
+
+.sidebar {
+    width: 30%;
+    float: right;
+    margin-top: 5px;
+    padding: 20px;
+    background-color: white;
+    border: 1px solid #ccc;
+    border-radius: 10px;
+}
+
+
+/* =====================================================
+   SECTION HEADINGS
+   ===================================================== */
+
+.section-title {
+    margin: 25px 0;
+    /* CSS Margin */
+    border-bottom: 3px solid #007bff;
+}
+
+/* Pseudo-element Example */
+.section-title::after {
+    content: " :";
+    color: red;
+}
+
+
+/* =====================================================
+   CARD GRID & PROFILE CARDS
+   ===================================================== */
+
+.card-grid {
+    display: inline-block;
+}
+
+/* Profile Card (Doctors / Patients) */
+.profile-card {
+    background-color: white;
+    border-radius: 12px;
+    padding: 15px;
+    margin: 15px;
+    display: inline-block;
+    vertical-align: top;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+    /* CSS Shadow */
+    text-align: center;
+}
+
+/* Profile Images */
+.profile-card img {
+    width: 120px;
+    /* CSS Width */
+    height: 120px;
+    /* CSS Height */
+    border-radius: 50%;
+    margin-bottom: 10px;
+    background-color: #00c6ff;
+}
+
+/* Hover Effect + Opacity */
+.profile-card:hover {
+    opacity: 0.5;
+    /* CSS Opacity */
+    background-color: #007bff;
+    color: white;
+    cursor: pointer;
+}
+
+
+/* =====================================================
+   TABLE SECTION (SERVICES)
+   ===================================================== */
+
+/* Rounded table */
+table {
+    width: 100%;
+    border-collapse: separate;
+    /* important for border-radius */
+    border-spacing: 0;
+    /* remove gaps between cells */
+    border-radius: 12px;
+    /* your rounded corners */
+    overflow: hidden;
+    /* ensures corners are visible */
+    box-shadow: 0 4px 10px rgba(0, 0, 0, 0.1);
+    /* optional shadow */
+    background: #13abe2;
+    color: white;
+    cursor: pointer;
+}
+
+/* Table cells */
+th,
+td {
+    border: 1px solid navy;
+    padding: 10px;
+    text-align: center;
+}
+
+/* Optional: different background for header */
+th {
+    background-color: #007bff;
+    color: white;
+}
+
+/* Row hover effect - applies when any cell hovered */
+tr:hover {
+    background-color: navy;
+    transition: background 0.3s ease;
+}
+
+/* Make the hover smoother */
+td, th {
+    transition: background 0.3s ease;
+}
+
+/* =====================================================
+   OVERFLOW CONTENT
+   ===================================================== */
+
+.overflow-box {
+    height: 80px;
+    /* CSS Height */
+    overflow: auto;
+    /* CSS Overflow */
+    border: 2px dashed #007bff;
+    padding: 10px;
+    background-color: white;
+}
+
+
+/* =====================================================
+   FIXED BADGE (POSITION & Z-INDEX)
+   ===================================================== */
+
+.badge {
+    position: fixed;
+    /* CSS Position */
+    bottom: 20px;
+    right: 20px;
+    background-color: red;
+    color: white;
+    padding: 10px 15px;
+    z-index: 999;
+    /* CSS Z-index */
+    cursor: pointer;
+    border-radius: 10px;
+}
+
+
+/* =====================================================
+   ABOUT SECTION
+   ===================================================== */
+
+.about-section {
+    background-color: white;
+    padding: 20px;
+    border-left: 5px solid #007bff;
+    margin-bottom: 25px;
+}
+
+.about-section p {
+    margin-bottom: 10px;
+    line-height: 1.6;
+    /* CSS Text */
+    text-align: justify;
+}
+
+.about-section i {
+    color: #007bff;
+    margin-right: 5px;
+}
+
+
+/* =====================================================
+   CONTACT SECTION
+   ===================================================== */
+
+.contact-section {
+    text-align: center;
+}
+
+.contact-card {
+    display: inline-block;
+    width: 250px;
+    margin: 15px;
+    padding: 20px;
+    background-color: white;
+    border-radius: 10px;
+    box-shadow: 0 5px 15px rgba(0, 0, 0, 0.15);
+}
+
+.contact-card i {
+    font-size: 30px;
+    color: #007bff;
+    margin-bottom: 10px;
+}
+
+.contact-card h4 {
+    margin-bottom: 5px;
+}
+
+/* Hover Effect */
+.contact-card:hover {
+    background-color: #f0f8ff;
+}
+
+
+/* =====================================================
+   FOOTER
+   ===================================================== */
+
+footer {
+    clear: both;
+    background-color: #222;
+    color: white;
+    text-align: center;
+    padding: 25px;
+    margin-top: 30px;
+}
+
+/* =============================================
+   FIX: Sticky Navbar Anchor Issue
+   ============================================= */
+
+#home,
+#services,
+#about,
+#contact {
+    scroll-margin-top: 80px;
+    /* navbar height */
+}
+
+html {
+    scroll-behavior: smooth;
+}
